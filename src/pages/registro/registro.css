@@ -1,0 +1,28 @@
+.txtRegis {
+    text-align: center;
+    color: var(--verde-oscuro);
+}
+
+.sctRegis {
+    border: 1px solid #e0dcd3;
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 30px;
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto 50px;
+}
+
+.botonRegis {
+    color: #f7f7f7;
+    background-color: var(--verde);
+}
+
+.botonRegis:hover {
+    color: #ffffff;
+    background-color: var(--verde-oscuro);
+}
+
+.btnLogin {
+    color: var(--verde-oscuro);
+}

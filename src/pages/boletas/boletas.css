@@ -1,0 +1,17 @@
+.txtBoletas {
+    text-align: center;
+    color: var(--verde-oscuro);
+}
+
+.sctBoletas {
+    border: 1px solid #e0dcd3;
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 30px;
+}
+
+@media (max-width: 576px) {
+    .sctBoletas {
+        padding: 16px;
+    }
+}

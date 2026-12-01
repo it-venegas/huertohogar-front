@@ -1,0 +1,24 @@
+.txtCat {
+    text-align: center;
+    color: var(--verde-oscuro);
+}
+
+.sctCat {
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+.filtro {
+    border-radius: 999px;
+}
+
+.filtro.activo {
+    background-color: var(--verde);
+    color: #ffffff;
+    border-color: var(--verde);
+}
+
+.conteoResultados {
+    color: var(--texto-suave);
+    font-size: 0.9rem;
+}

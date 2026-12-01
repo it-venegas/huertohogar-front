@@ -1,0 +1,17 @@
+.txtUsuarios {
+    text-align: center;
+    color: var(--verde-oscuro);
+}
+
+.sctUsuarios {
+    border: 1px solid #e0dcd3;
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 30px;
+}
+
+@media (max-width: 576px) {
+    .sctUsuarios {
+        padding: 16px;
+    }
+}

@@ -1,0 +1,14 @@
+.filaAdmin td {
+    vertical-align: middle;
+}
+
+.imgAdmin {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.precioAdmin {
+    width: 120px;
+}

@@ -1,0 +1,21 @@
+.txtDetalleBoleta {
+    text-align: center;
+    color: var(--verde-oscuro);
+}
+
+.sctDetalleBoleta {
+    border: 1px solid #e0dcd3;
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 30px;
+}
+
+.totalesBoleta {
+    text-align: right;
+}
+
+@media (max-width: 576px) {
+    .sctDetalleBoleta {
+        padding: 16px;
+    }
+}

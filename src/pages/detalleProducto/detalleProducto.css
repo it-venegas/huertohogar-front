@@ -1,0 +1,22 @@
+.txtDetalleProducto {
+    text-align: center;
+    color: var(--verde-oscuro);
+}
+
+.sctDetalleProducto {
+    border: 1px solid #e0dcd3;
+    border-radius: 10px;
+    background-color: #ffffff;
+    padding: 30px;
+}
+
+.imgDetalle {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+@media (max-width: 576px) {
+    .sctDetalleProducto {
+        padding: 16px;
+    }
+}
